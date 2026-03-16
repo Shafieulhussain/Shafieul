@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LLM-Powered Log Anomaly Detector
 
 > AI-driven system log analysis combining ML anomaly detection with LLM root-cause summarization.
@@ -164,3 +165,6 @@ The LLM summarizer gracefully falls back to a rule-based summary engine that ana
 
 **Shafieul Hussain Mohammad**
 [LinkedIn](https://www.linkedin.com/in/shafieul) · [Email](mailto:shafieulhussain.sh@gmail.com)
+=======
+# Shafieul
+>>>>>>> 3cf0ab76f20040528b7ea49279a76950212c3727
